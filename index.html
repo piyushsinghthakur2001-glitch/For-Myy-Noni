@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#9f1239">
+<title>Our Little World — For Noni ❤️</title>
+<style>
+:root{--rose:#e11d48;--deep:#881337;--pink:#fff1f2;--cream:#fffafa;--ink:#4a1024}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(135deg,#fff1f2,#ffe4e6 45%,#fff7ed);overflow-x:hidden}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 18px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#fb7185;opacity:.16;font-size:clamp(150px,30vw,360px);pointer-events:none}
+.hero:before{top:-65px;left:-35px;transform:rotate(-18deg)}.hero:after{bottom:-120px;right:-20px;transform:rotate(18deg)}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font:600 11px Arial,sans-serif;color:#be123c}
+h1{font-size:clamp(3.1rem,12vw,7rem);line-height:.92;margin:18px 0;color:var(--deep);font-weight:500}
+h1 span{display:block;color:var(--rose);font-style:italic}
+.subtitle{font:16px/1.7 Arial,sans-serif;max-width:510px;margin:22px auto;color:#7f1d3b}
+.pill{display:inline-block;border:1px solid #fda4af;border-radius:999px;padding:10px 18px;font:12px Arial,sans-serif;letter-spacing:.08em;color:#9f1239;background:#ffffff9c}
+.primary,.secondary{border:0;border-radius:999px;padding:14px 23px;background:var(--deep);color:white;box-shadow:0 9px 24px #88133730;transition:.2s}
+.primary:hover,.secondary:hover{transform:translateY(-2px);background:#be123c}
+.hero .primary{margin-top:20px}
+section{padding:76px 18px;max-width:1000px;margin:auto}
+.section-kicker{text-align:center;text-transform:uppercase;letter-spacing:.2em;color:#be123c;font:600 11px Arial,sans-serif}
+h2{text-align:center;font-size:clamp(2rem,7vw,3.5rem);font-weight:500;margin:12px 0 14px;color:var(--deep)}
+.lead{text-align:center;font:15px/1.8 Arial,sans-serif;color:#854052;max-width:620px;margin:0 auto 32px}
+.panel{background:#ffffffb8;border:1px solid #fecdd3;border-radius:26px;padding:clamp(22px,5vw,42px);box-shadow:0 18px 55px #9f12390d}
+.letter{font-size:clamp(17px,3vw,20px);line-height:1.9;white-space:pre-line}
+.signature{font-style:italic;color:#be123c;font-size:25px;margin-top:20px}
+.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.reason{padding:22px;border-radius:20px;background:#fff;border:1px solid #fecdd3;min-height:125px}
+.reason b{display:block;color:#be123c;font-size:24px;margin-bottom:10px}
+.reason p{font:14px/1.6 Arial,sans-serif;margin:0;color:#713348}
+.timeline{max-width:650px;margin:auto;border-left:2px solid #fda4af;padding-left:24px}
+.moment{position:relative;padding:0 0 25px}
+.moment:before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:#e11d48;left:-31px;top:5px;box-shadow:0 0 0 5px #ffe4e6}
+.moment h3{margin:0 0 6px;color:#9f1239;font-size:20px;font-weight:500}
+.moment p{margin:0;font:14px/1.7 Arial,sans-serif;color:#854052}
+.upload{display:block;margin:18px auto 0;max-width:100%;font:13px Arial,sans-serif;color:#854052}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:20px}
+.photo-grid img{width:100%;height:190px;object-fit:cover;border-radius:16px;border:3px solid white;box-shadow:0 8px 24px #88133718}
+.photo-note{text-align:center;font:13px Arial,sans-serif;color:#9f5268;margin-top:12px}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}
+.timebox{background:#fff;border:1px solid #fecdd3;border-radius:16px;padding:14px 18px;min-width:76px;text-align:center}
+.timebox strong{display:block;font-size:28px;color:#be123c}.timebox span{font:10px Arial,sans-serif;letter-spacing:.12em;color:#9f5268}
+.surprise{text-align:center}
+.big-heart{font-size:60px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+footer{text-align:center;padding:30px 15px 45px;color:#9f5268;font:12px Arial,sans-serif}
+.floating{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:floatUp 5s linear forwards;color:#e11d48}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.small{font:12px/1.6 Arial,sans-serif;color:#9f5268}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+ <div class="hero-inner">
+  <div class="eyebrow">A little website, made with a lot of love</div>
+  <h1>Our Little <span>World</span></h1>
+  <div class="pill">29 NOVEMBER 2026 · OUR DAY</div>
+  <p class="subtitle">For my Noni — every little moment with you deserves its own beautiful place.</p>
+  <button class="primary" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your surprise ♥</button>
+ </div>
+</header>
+
+<section id="letter">
+ <div class="section-kicker">A letter for you</div><h2>Dear Noni,</h2>
+ <p class="lead">A few words from Piyush, just for you.</p>
+ <div class="panel">
+  <div class="letter">Happy Anniversary, meri Noni! ❤️
+
+I don't know how to put every feeling into words, but I do know one thing — you are genuinely so special to me. Thank you for being a part of my life, for all our little conversations, our silly moments, our nok-jhok, and the memories we keep making.
+
+I may not always express everything perfectly, and sometimes I may fall short of giving you the time you deserve, but please never doubt how much you mean to me. Your smile matters to me, and I hope I keep giving you reasons to smile.
+
+Here's to more laughter, more memories, more little adventures, and many more anniversaries together. I want us to keep choosing understanding, patience, and each other through every season.
+
+You are my favourite part of so many ordinary days. ❤️</div>
+  <div class="signature">Piyush loves you, Noni. ❤️</div>
+ </div>
+</section>
+
+<section id="reasons">
+ <div class="section-kicker">Little things, big feelings</div><h2>Reasons I love you</h2>
+ <p class="lead">A few of the countless things that make you, you.</p>
+ <div class="grid">
+  <div class="reason"><b>01 ♡</b><p>Your smile can make an ordinary day feel special.</p></div>
+  <div class="reason"><b>02 ♡</b><p>The way you make even small moments memorable.</p></div>
+  <div class="reason"><b>03 ♡</b><p>Your cute little ways and the happiness you bring.</p></div>
+  <div class="reason"><b>04 ♡</b><p>Our silly jokes, endless talks, and nok-jhok.</p></div>
+  <div class="reason"><b>05 ♡</b><p>Because I can be myself around you.</p></div>
+  <div class="reason"><b>06 ♡</b><p>Simply because you're my Noni. ❤️</p></div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="section-kicker">Our favourite moments</div><h2>A memory corner</h2>
+ <p class="lead">Add your favourite photos here and turn this page into your own little album.</p>
+ <div class="panel">
+  <label class="small" for="photos">Choose photos from your phone (they stay on this device/browser):</label>
+  <input class="upload" id="photos" type="file" accept="image/*" multiple>
+  <div class="photo-grid" id="photoGrid"></div>
+  <div class="photo-note" id="photoNote">Your memories will appear here ✨</div>
+ </div>
+</section>
+
+<section id="journey">
+ <div class="section-kicker">Still writing our story</div><h2>Our little journey</h2>
+ <p class="lead">The best chapters are the ones still waiting to happen.</p>
+ <div class="timeline">
+  <div class="moment"><h3>The beginning</h3><p>The day our story started becoming ours. Add your special date or memory here.</p></div>
+  <div class="moment"><h3>All the little things</h3><p>The conversations, laughter, surprises, and moments that became precious.</p></div>
+  <div class="moment"><h3>29 November 2026</h3><p>Another beautiful page in our story. Happy Anniversary, Noni! ❤️</p></div>
+  <div class="moment"><h3>More memories to come</h3><p>More smiles, more adventures, and more reasons to celebrate us.</p></div>
+ </div>
+</section>
+
+<section id="count">
+ <div class="section-kicker">Our special day</div><h2>Counting the moments</h2>
+ <p class="lead" id="countMessage">Until our anniversary...</p>
+ <div class="countdown" id="countdown">
+  <div class="timebox"><strong id="days">00</strong><span>DAYS</span></div>
+  <div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div>
+  <div class="timebox"><strong id="minutes">00</strong><span>MINUTES</span></div>
+  <div class="timebox"><strong id="seconds">00</strong><span>SECONDS</span></div>
+ </div>
+</section>
+
+<section class="surprise" id="surprise">
+ <div class="section-kicker">One last thing</div><h2>A little surprise</h2>
+ <div class="big-heart">❤️</div>
+ <p class="lead">Noni, whenever you open this page, remember...</p>
+ <button class="primary" onclick="reveal()">Tap for your message 💌</button>
+ <div class="panel hidden" id="finalMessage" style="margin:25px auto;max-width:650px">
+  <div class="letter" style="text-align:center">No matter how many pages I make, they still won't be enough to write everything you mean to me.
+
+Thank you for being you, Noni.
+
+<strong style="color:#be123c">Piyush loves you, Noni. Always keep smiling. ❤️🫶🏻</strong></div>
+ </div>
+</section>
+<footer>Made with love by Piyush · For Noni, on 29.11.2026 ♡</footer>
+<script>
+function reveal(){
+ const box=document.getElementById('finalMessage');box.classList.remove('hidden');
+ for(let i=0;i<18;i++){const h=document.createElement('span');h.className='floating';h.textContent=['♥','♡','❤'][i%3];h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),6500)}
+}
+const target=new Date(2026,10,29,0,0,0);
+function tick(){
+ let diff=target-new Date();
+ if(diff<=0){document.getElementById('countMessage').textContent='Today is our day! Happy Anniversary, Noni! ❤️';document.getElementById('countdown').classList.add('hidden');return}
+ const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+ document.getElementById('days').textContent=String(d).padStart(2,'0');
+ document.getElementById('hours').textContent=String(h).padStart(2,'0');
+ document.getElementById('minutes').textContent=String(m).padStart(2,'0');
+ document.getElementById('seconds').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+document.getElementById('photos').addEventListener('change',e=>{
+ const grid=document.getElementById('photoGrid');grid.innerHTML='';
+ [...e.target.files].forEach(file=>{if(!file.type.startsWith('image/'))return;const img=document.createElement('img');img.alt='A memory with Noni';img.src=URL.createObjectURL(file);grid.appendChild(img)});
+ document.getElementById('photoNote').textContent=grid.children.length?'Your lovely memories ❤️':'No photos selected yet';
+});
+</script>
+</body>
+</html>
